@@ -36,3 +36,4 @@ console.log(userName); let userName = "Ани";
 |---|---|
 | [`slides/`](slides/README.ru.md) | Слайды урока (на армянском языке) |
 | [`classwork/`](classwork/README.ru.md) | Код, написанный на уроке |
+| [`students/`](students/README.ru.md) | Домашние задания и работы учеников на уроке |

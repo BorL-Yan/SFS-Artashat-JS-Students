@@ -86,3 +86,4 @@ button:disabled { background: #9ca3af; cursor: not-allowed; }
 |---|---|
 | [`slides/`](slides/) | Դասի սլայդները |
 | [`classwork/`](classwork/) | Դասին գրված կոդը |
+| [`students/`](students/) | Աշակերտների տնային և դասարանական աշխատանքները |

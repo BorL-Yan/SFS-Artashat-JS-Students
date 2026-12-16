@@ -36,3 +36,4 @@ console.log(userName); let userName = "Անի";
 |---|---|
 | [`slides/`](slides/) | Դասի սլայդները |
 | [`classwork/`](classwork/) | Դասին գրված կոդը |
+| [`students/`](students/) | Աշակերտների տնային և դասարանական աշխատանքները |

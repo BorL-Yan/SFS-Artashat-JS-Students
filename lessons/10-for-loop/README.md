@@ -64,3 +64,4 @@ for (let row = 1; row <= 5; row++) {
 |---|---|
 | [`slides/`](slides/) | Դասի սլայդները |
 | [`classwork/`](classwork/) | Դասին գրված կոդը |
+| [`students/`](students/) | Աշակերտների տնային և դասարանական աշխատանքները |

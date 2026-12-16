@@ -44,3 +44,4 @@ startBtn.addEventListener("click", () => alert("Սկսեցինք!"));
 |---|---|
 | [`slides/`](slides/) | Դասի սլայդները |
 | [`classwork/`](classwork/) | Դասին գրված կոդը |
+| [`students/`](students/) | Աշակերտների տնային և դասարանական աշխատանքները |
