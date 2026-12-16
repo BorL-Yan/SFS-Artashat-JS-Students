@@ -1,5 +1,7 @@
 # Դաս 16 · Զանգվածներ (Arrays)
 
+🇦🇲 Հայերեն · [🇷🇺 Русский](README.ru.md)
+
 Շաբաթ 6 · Չորեքշաբթի · 📗 Լեկցիա
 
 > [🏠 Գլխավոր](../../README.md) · [⬅️ Դաս 15](../15-practice-function-factory/) · [Դաս 17 ➡️](../17-objects-array-methods/)

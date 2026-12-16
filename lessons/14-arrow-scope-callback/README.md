@@ -1,5 +1,7 @@
 # Դաս 14 · Arrow ֆունկցիաներ, տեսանելիության տիրույթ (scope), callback
 
+🇦🇲 Հայերեն · [🇷🇺 Русский](README.ru.md)
+
 Շաբաթ 5 · Ուրբաթ · 📗 Լեկցիա
 
 > [🏠 Գլխավոր](../../README.md) · [⬅️ Դաս 13](../13-functions-basics/) · [Դաս 15 ➡️](../15-practice-function-factory/)
