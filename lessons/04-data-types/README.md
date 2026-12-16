@@ -1,5 +1,7 @@
 # Դաս 4 · Տվյալների տիպեր
 
+🇦🇲 Հայերեն · [🇷🇺 Русский](README.ru.md)
+
 Շաբաթ 2 · Չորեքշաբթի · 📗 Լեկցիա
 
 > [🏠 Գլխավոր](../../README.md) · [⬅️ Դաս 3](../03-practice-digital-passport/) · [Դաս 5 ➡️](../05-operators-type-conversion/)

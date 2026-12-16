@@ -1,5 +1,7 @@
 # Դաս 11 · `while`, `do...while`, `break`, `continue`
 
+🇦🇲 Հայերեն · [🇷🇺 Русский](README.ru.md)
+
 Շաբաթ 4 · Ուրբաթ · 📗 Լեկցիա
 
 > [🏠 Գլխավոր](../../README.md) · [⬅️ Դաս 10](../10-for-loop/) · [Դաս 12 ➡️](../12-practice-loops-challenge/)

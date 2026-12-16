@@ -1,5 +1,7 @@
 # Դաս 7 · Պայմանական օպերատոր `if` / `else`
 
+🇦🇲 Հայերեն · [🇷🇺 Русский](README.ru.md)
+
 Շաբաթ 3 · Չորեքշաբթի · 📗 Լեկցիա
 
 > [🏠 Գլխավոր](../../README.md) · [⬅️ Դաս 6](../06-practice-mini-calculators/) · [Դաս 8 ➡️](../08-logical-operators-switch/)
