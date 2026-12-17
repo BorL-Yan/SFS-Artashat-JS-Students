@@ -54,6 +54,6 @@ age = 15;            // ✅ let-ը կարելի է փոխել
 
 | | |
 |---|---|
-| [`slides/`](slides/) | Դասի սլայդները |
+| [`slides/lesson-02.pdf`](slides/lesson-02.pdf) | Դասի սլայդները |
 | [`classwork/`](classwork/) | Դասին գրված կոդը |
 | [`students/`](students/) | Աշակերտների տնային և դասարանական աշխատանքները |
