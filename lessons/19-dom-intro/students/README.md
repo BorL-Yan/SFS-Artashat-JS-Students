@@ -13,9 +13,12 @@
 | **Ero** | [`Ero/homework/`](Ero/homework/) | [`Ero/classwork/`](Ero/classwork/) |
 | **Hovsep** | [`Hovsep/homework/`](Hovsep/homework/) | [`Hovsep/classwork/`](Hovsep/classwork/) |
 
-**Ինչպես դնել աշխատանքը**
-1. Բացիր **քո** անունով թղթապանակը
-2. Ընտրիր `homework/` (տնային աշխատանք) կամ `classwork/` (դասին արածը)
-3. Սեղմիր **Add file → Upload files**, քաշիր ֆայլերը (`index.html`, `script.js` …) և սեղմիր **Commit changes**
+**Ինչպես ուղարկել աշխատանքը** (GitHub Desktop)
+1. Վերևում **Current branch** → ընտրիր **քո** ճյուղը (չկա՞՝ ստեղծիր **New branch**-ով, անունը՝ քո անունով)
+2. Սեղմիր **Fetch origin**, հետո **Branch → Update from main**
+3. Ֆայլերը (`index.html`, `script.js` …) դիր **քո** թղթապանակում՝ `homework/` կամ `classwork/`
+4. **Commit to «քո ճյուղը»** → **Push origin** → **Create Pull Request**
+
+Մանրամասն, քայլ առ քայլ և պարզ տարբերակով՝ [ինչպես ուղարկել աշխատանքը](../../../how-to-submit.md)։
 
 Մի՛ փոխիր ուրիշի թղթապանակը։ `.gitkeep` ֆայլը դատարկ է, այն կարելի է թողնել։

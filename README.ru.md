@@ -19,6 +19,7 @@
 | | |
 |---|---|
 | [**setup.ru.md**](setup.ru.md) | Что нужно установить на компьютер |
+| [**how-to-submit.ru.md**](how-to-submit.ru.md) | Как сдать домашнее задание через GitHub Desktop |
 | [**lessons/**](#-уроки) | Папка для каждого урока: цели, код, домашнее задание, слайды |
 | [**final-project.ru.md**](final-project.ru.md) | Требования к итоговому проекту и оценивание |
 | [**cheatsheets/**](cheatsheets/) | [Шпаргалка по `button`/`label`/`table`](cheatsheets/button-label-table.ru.md), [словарь терминов](cheatsheets/glossary.ru.md), [полезные ресурсы](cheatsheets/resources.ru.md) |
@@ -39,7 +40,7 @@ lessons/02-environment-variables/
     └── Hovsep/
 ```
 
-Свои домашние задания и работы с урока клади в `students/`, в папку со **своим** именем (начиная с урока 2).
+Свои домашние задания и работы с урока клади в `students/`, в папку со **своим** именем (начиная с урока 2). Как сдать: [how-to-submit.ru.md](how-to-submit.ru.md).
 
 Практические задания бывают трёх уровней: 🟢 базовый (обязателен для всех) · 🟡 средний · 🔴 сложный.
 

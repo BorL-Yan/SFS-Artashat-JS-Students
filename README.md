@@ -17,6 +17,7 @@
 | | |
 |---|---|
 | [**setup.md**](setup.md) | Ինչ է պետք տեղադրել համակարգչում |
+| [**how-to-submit.md**](how-to-submit.md) | Ինչպես ուղարկել տնային աշխատանքը GitHub Desktop-ով |
 | [**lessons/**](lessons/) | Ամեն դասի թղթապանակ՝ նպատակներ, կոդ, տնային աշխատանք, սլայդներ |
 | [**final-project.md**](final-project.md) | Ավարտական նախագծի պահանջները և գնահատումը |
 | [**cheatsheets/**](cheatsheets/) | [`button`/`label`/`table` հուշաթերթ](cheatsheets/button-label-table.md), [տերմինների բառարան](cheatsheets/glossary.md), [օգտակար ռեսուրսներ](cheatsheets/resources.md) |
@@ -37,7 +38,7 @@ lessons/02-environment-variables/
     └── Hovsep/
 ```
 
-Քո տնային և դասին արած աշխատանքը դիր `students/`-ում՝ **քո** անունով թղթապանակում (Դաս 2-ից սկսած)։
+Քո տնային և դասին արած աշխատանքը դիր `students/`-ում՝ **քո** անունով թղթապանակում (Դաս 2-ից սկսած)։ Ինչպես ուղարկել՝ [how-to-submit.md](how-to-submit.md)։
 
 Գործնական առաջադրանքները երեք մակարդակի են՝ 🟢 հիմնական (պարտադիր բոլորի համար) · 🟡 միջին · 🔴 բարդ։
 

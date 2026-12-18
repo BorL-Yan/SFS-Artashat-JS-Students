@@ -13,9 +13,12 @@
 | **Ero** | [`Ero/homework/`](Ero/homework/) | [`Ero/classwork/`](Ero/classwork/) |
 | **Hovsep** | [`Hovsep/homework/`](Hovsep/homework/) | [`Hovsep/classwork/`](Hovsep/classwork/) |
 
-**Как добавить работу**
-1. Открой папку со **своим** именем
-2. Выбери `homework/` (домашнее задание) или `classwork/` (работа на уроке)
-3. Нажми **Add file → Upload files**, перетащи файлы (`index.html`, `script.js` …) и нажми **Commit changes**
+**Как сдать работу** (GitHub Desktop)
+1. Вверху **Current branch** → выбери **свою** ветку (нет? создай через **New branch**, назови своим именем)
+2. Нажми **Fetch origin**, затем **Branch → Update from main**
+3. Положи файлы (`index.html`, `script.js` …) в **свою** папку: `homework/` или `classwork/`
+4. **Commit to «твоя ветка»** → **Push origin** → **Create Pull Request**
+
+Подробно, шаг за шагом и в простом варианте: [как сдать работу](../../../how-to-submit.ru.md).
 
 Не меняй чужие папки. Файл `.gitkeep` пустой, его можно оставить.
