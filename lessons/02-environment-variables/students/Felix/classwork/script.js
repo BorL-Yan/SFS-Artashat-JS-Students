@@ -19,9 +19,3 @@ age = 14;
 
 
 
-
-let a = 1000;
-let b = 0;
-
-console.log("a")
-console.log("b")
