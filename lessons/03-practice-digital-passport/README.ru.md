@@ -375,5 +375,6 @@ console.log("А" + "Б" + 1 + 2);
 | | |
 |---|---|
 | [`slides/lesson-03.pdf`](slides/lesson-03.pdf) | Слайды урока на армянском (краткая версия; подробности — на этой странице) |
+| [`slides/lesson-03-tasks.pdf`](slides/lesson-03-tasks.pdf) | Итоговые задания и домашнее задание — слайдами (на армянском) |
 | [`classwork/`](classwork/README.ru.md) | Код, написанный на уроке |
 | [`students/`](students/README.ru.md) | Домашние и классные работы учеников |
