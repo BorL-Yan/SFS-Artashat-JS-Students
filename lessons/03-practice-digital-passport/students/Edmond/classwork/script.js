@@ -19,8 +19,9 @@
 
 // console.log("im anen@, " + firstName + "Azganun@, " + lastName + "Es, " + 13 + " tarekanem " + "es aprumem, " + city)
 
-let age = 13
-let BirthDay = 2013
-console.log("haqort tari es k@lnem " + (age + 1) + " tarekan")
+// let age = 13
+// let BirthDay = 2013
+// console.log("haqort tari es k@lnem " + (age + 1) + " tarekan")
 
-console.log("2030 tvakanin es k@lnem " + (2030 - BirthDay) + " tarekan")
+// console.log("2030 tvakanin es k@lnem " + (2030 - BirthDay) + " tarekan")
+
