@@ -376,5 +376,6 @@ let name = "գԱՅԱՆԵ";
 | | |
 |---|---|
 | [`slides/lesson-04.pdf`](slides/lesson-04.pdf) | Դասի սլայդները (կարճ ներկայացում. մանրամասները՝ այս էջում) |
+| [`slides/lesson-04-tasks.pdf`](slides/lesson-04-tasks.pdf) | Ամփոփիչ առաջադրանքները և տնային աշխատանքը՝ սլայդներով |
 | [`classwork/`](classwork/) | Դասին գրված կոդը |
 | [`students/`](students/) | Աշակերտների տնային և դասարանական աշխատանքները |
