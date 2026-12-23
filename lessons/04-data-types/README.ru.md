@@ -376,5 +376,6 @@ let name = "гАЯНЕ";
 | | |
 |---|---|
 | [`slides/lesson-04.pdf`](slides/lesson-04.pdf) | Слайды урока на армянском (краткая версия; подробности — на этой странице) |
+| [`slides/lesson-04-tasks.pdf`](slides/lesson-04-tasks.pdf) | Итоговые задания и домашнее задание — слайдами (на армянском) |
 | [`classwork/`](classwork/README.ru.md) | Код, написанный на уроке |
 | [`students/`](students/README.ru.md) | Домашние и классные работы учеников |
