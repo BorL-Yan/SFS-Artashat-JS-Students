@@ -28,7 +28,7 @@
 
 ```
 lessons/02-environment-variables/
-├── README.ru.md   ← цели урока, код, домашнее задание (README.md — на армянском)
+├── 02-environment-variables.ru.md   ← страница урока: цели, код, домашнее задание (без .ru — на армянском)
 ├── slides/        ← слайды урока (PDF)
 ├── classwork/     ← код, написанный на уроке
 └── students/      ← работы учеников
@@ -79,15 +79,15 @@ lessons/02-environment-variables/
 
 | Неделя | Среда · Лекция | Пятница · Лекция | Суббота · Практика |
 |:---:|---|---|---|
-| 1 | [1. Что такое программирование и JavaScript](lessons/01-what-is-programming/README.ru.md) | [2. Рабочая среда и переменные](lessons/02-environment-variables/README.ru.md) | [3. Мой цифровой паспорт](lessons/03-practice-digital-passport/README.ru.md) |
-| 2 | [4. Типы данных](lessons/04-data-types/README.ru.md) | [5. Операторы и преобразование типов](lessons/05-operators-type-conversion/README.ru.md) | [6. Мини-калькуляторы](lessons/06-practice-mini-calculators/README.ru.md) |
-| 3 | [7. Условный оператор `if` / `else`](lessons/07-if-else/README.ru.md) | [8. Логические операторы и `switch`](lessons/08-logical-operators-switch/README.ru.md) | [9. Программы, которые принимают решения](lessons/09-practice-decisions/README.ru.md) |
-| 4 | [10. Цикл `for`](lessons/10-for-loop/README.ru.md) | [11. `while`, `do...while`, `break`, `continue`](lessons/11-while-break-continue/README.ru.md) | [12. Челлендж по циклам](lessons/12-practice-loops-challenge/README.ru.md) |
-| 5 | [13. Функции: основы](lessons/13-functions-basics/README.ru.md) | [14. Стрелочные функции, область видимости (scope), callback](lessons/14-arrow-scope-callback/README.ru.md) | [15. Фабрика функций](lessons/15-practice-function-factory/README.ru.md) |
-| 6 | [16. Массивы (Arrays)](lessons/16-arrays/README.ru.md) | [17. Объекты и методы массивов](lessons/17-objects-array-methods/README.ru.md) | [18. Промежуточная проверка + обработка данных](lessons/18-practice-midterm-data/README.ru.md) |
-| 7 | [19. Введение в DOM: как JS «общается» с HTML](lessons/19-dom-intro/README.ru.md) | [20. Кнопки (`button`) и события (events)](lessons/20-button-events/README.ru.md) | [21. Мир кнопок](lessons/21-practice-buttons/README.ru.md) |
-| 8 | [22. `label` и `input`: ввод данных](lessons/22-label-input/README.ru.md) | [23. Формы (`form`), события и валидация](lessons/23-forms-validation/README.ru.md) | [24. Интерактивные формы](lessons/24-practice-interactive-forms/README.ru.md) |
-| 9 | [25. Таблицы: HTML-структура и создание с помощью JS](lessons/25-tables-basics/README.ru.md) | [26. Интерактивная таблица: добавление, удаление, сортировка, поиск](lessons/26-interactive-table/README.ru.md) | [27. Мини-проект «Электронный журнал»](lessons/27-practice-gradebook/README.ru.md) |
-| 10 | [28. Что такое искусственный интеллект (AI)](lessons/28-what-is-ai/README.ru.md) | [29. Промптинг: как правильно «разговаривать» с AI](lessons/29-prompting/README.ru.md) | [30. AI как личный репетитор](lessons/30-practice-ai-tutor/README.ru.md) |
-| 11 | [31. AI-ассистенты в редакторе кода и отладка](lessons/31-ai-in-editor-debugging/README.ru.md) | [32. Данные из интернета: `fetch`, JSON, API и как работают AI-приложения](lessons/32-fetch-json-api/README.ru.md) | [33. Итоговый проект: планирование и старт вместе с AI](lessons/33-practice-final-project-start/README.ru.md) |
-| 12 | [34. Качество кода и публикация проекта (GitHub Pages)](lessons/34-code-quality-github-pages/README.ru.md) | [35. Итоги: повторение всего курса и следующие шаги](lessons/35-course-review/README.ru.md) | [36. Demo Day: презентация итоговых проектов 🚀](lessons/36-demo-day/README.ru.md) |
+| 1 | [1. Что такое программирование и JavaScript](lessons/01-what-is-programming/01-what-is-programming.ru.md) | [2. Рабочая среда и переменные](lessons/02-environment-variables/02-environment-variables.ru.md) | [3. Мой цифровой паспорт](lessons/03-practice-digital-passport/03-practice-digital-passport.ru.md) |
+| 2 | [4. Типы данных](lessons/04-data-types/04-data-types.ru.md) | [5. Операторы и преобразование типов](lessons/05-operators-type-conversion/05-operators-type-conversion.ru.md) | [6. Мини-калькуляторы](lessons/06-practice-mini-calculators/06-practice-mini-calculators.ru.md) |
+| 3 | [7. Условный оператор `if` / `else`](lessons/07-if-else/07-if-else.ru.md) | [8. Логические операторы и `switch`](lessons/08-logical-operators-switch/08-logical-operators-switch.ru.md) | [9. Программы, которые принимают решения](lessons/09-practice-decisions/09-practice-decisions.ru.md) |
+| 4 | [10. Цикл `for`](lessons/10-for-loop/10-for-loop.ru.md) | [11. `while`, `do...while`, `break`, `continue`](lessons/11-while-break-continue/11-while-break-continue.ru.md) | [12. Челлендж по циклам](lessons/12-practice-loops-challenge/12-practice-loops-challenge.ru.md) |
+| 5 | [13. Функции: основы](lessons/13-functions-basics/13-functions-basics.ru.md) | [14. Стрелочные функции, область видимости (scope), callback](lessons/14-arrow-scope-callback/14-arrow-scope-callback.ru.md) | [15. Фабрика функций](lessons/15-practice-function-factory/15-practice-function-factory.ru.md) |
+| 6 | [16. Массивы (Arrays)](lessons/16-arrays/16-arrays.ru.md) | [17. Объекты и методы массивов](lessons/17-objects-array-methods/17-objects-array-methods.ru.md) | [18. Промежуточная проверка + обработка данных](lessons/18-practice-midterm-data/18-practice-midterm-data.ru.md) |
+| 7 | [19. Введение в DOM: как JS «общается» с HTML](lessons/19-dom-intro/19-dom-intro.ru.md) | [20. Кнопки (`button`) и события (events)](lessons/20-button-events/20-button-events.ru.md) | [21. Мир кнопок](lessons/21-practice-buttons/21-practice-buttons.ru.md) |
+| 8 | [22. `label` и `input`: ввод данных](lessons/22-label-input/22-label-input.ru.md) | [23. Формы (`form`), события и валидация](lessons/23-forms-validation/23-forms-validation.ru.md) | [24. Интерактивные формы](lessons/24-practice-interactive-forms/24-practice-interactive-forms.ru.md) |
+| 9 | [25. Таблицы: HTML-структура и создание с помощью JS](lessons/25-tables-basics/25-tables-basics.ru.md) | [26. Интерактивная таблица: добавление, удаление, сортировка, поиск](lessons/26-interactive-table/26-interactive-table.ru.md) | [27. Мини-проект «Электронный журнал»](lessons/27-practice-gradebook/27-practice-gradebook.ru.md) |
+| 10 | [28. Что такое искусственный интеллект (AI)](lessons/28-what-is-ai/28-what-is-ai.ru.md) | [29. Промптинг: как правильно «разговаривать» с AI](lessons/29-prompting/29-prompting.ru.md) | [30. AI как личный репетитор](lessons/30-practice-ai-tutor/30-practice-ai-tutor.ru.md) |
+| 11 | [31. AI-ассистенты в редакторе кода и отладка](lessons/31-ai-in-editor-debugging/31-ai-in-editor-debugging.ru.md) | [32. Данные из интернета: `fetch`, JSON, API и как работают AI-приложения](lessons/32-fetch-json-api/32-fetch-json-api.ru.md) | [33. Итоговый проект: планирование и старт вместе с AI](lessons/33-practice-final-project-start/33-practice-final-project-start.ru.md) |
+| 12 | [34. Качество кода и публикация проекта (GitHub Pages)](lessons/34-code-quality-github-pages/34-code-quality-github-pages.ru.md) | [35. Итоги: повторение всего курса и следующие шаги](lessons/35-course-review/35-course-review.ru.md) | [36. Demo Day: презентация итоговых проектов 🚀](lessons/36-demo-day/36-demo-day.ru.md) |

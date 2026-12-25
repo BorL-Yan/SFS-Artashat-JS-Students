@@ -26,7 +26,7 @@
 
 ```
 lessons/02-environment-variables/
-├── README.md    ← դասի նպատակները, կոդը, տնային աշխատանքը
+├── 02-environment-variables.md   ← դասի էջը՝ նպատակներ, կոդ, տնային աշխատանք (ֆայլի անունը = դասի անունը)
 ├── slides/      ← դասի սլայդները (PDF)
 ├── classwork/   ← դասին գրված կոդը
 └── students/    ← աշակերտների աշխատանքները
@@ -77,15 +77,15 @@ lessons/02-environment-variables/
 
 | Շաբաթ | Չորեքշաբթի · Լեկցիա | Ուրբաթ · Լեկցիա | Շաբաթ օր · Գործնական |
 |:---:|---|---|---|
-| 1 | [1. Ի՞նչ է ծրագրավորումը և JavaScript-ը](lessons/01-what-is-programming/) | [2. Աշխատանքային միջավայր և փոփոխականներ](lessons/02-environment-variables/) | [3. Իմ թվային անձնագիրը](lessons/03-practice-digital-passport/) |
-| 2 | [4. Տվյալների տիպեր](lessons/04-data-types/) | [5. Օպերատորներ և տիպերի փոխակերպում](lessons/05-operators-type-conversion/) | [6. Մինի-հաշվիչներ](lessons/06-practice-mini-calculators/) |
-| 3 | [7. Պայմանական օպերատոր `if` / `else`](lessons/07-if-else/) | [8. Տրամաբանական օպերատորներ և `switch`](lessons/08-logical-operators-switch/) | [9. Որոշումներ կայացնող ծրագրեր](lessons/09-practice-decisions/) |
-| 4 | [10. `for` ցիկլ](lessons/10-for-loop/) | [11. `while`, `do...while`, `break`, `continue`](lessons/11-while-break-continue/) | [12. Ցիկլերի մարտահրավեր](lessons/12-practice-loops-challenge/) |
-| 5 | [13. Ֆունկցիաներ. հիմունքներ](lessons/13-functions-basics/) | [14. Arrow ֆունկցիաներ, տեսանելիության տիրույթ (scope), callback](lessons/14-arrow-scope-callback/) | [15. Ֆունկցիաների գործարան](lessons/15-practice-function-factory/) |
-| 6 | [16. Զանգվածներ (Arrays)](lessons/16-arrays/) | [17. Օբյեկտներ և զանգվածների մեթոդներ](lessons/17-objects-array-methods/) | [18. Միջանկյալ ստուգում + Տվյալների մշակում](lessons/18-practice-midterm-data/) |
-| 7 | [19. DOM-ի ներածություն. ինչպես է JS-ը "խոսում" HTML-ի հետ](lessons/19-dom-intro/) | [20. Կոճակներ (`button`) և իրադարձություններ (events)](lessons/20-button-events/) | [21. Կոճակների աշխարհ](lessons/21-practice-buttons/) |
-| 8 | [22. `label` և `input`. տվյալների մուտքագրում](lessons/22-label-input/) | [23. Ձևեր (`form`), իրադարձություններ և վալիդացիա](lessons/23-forms-validation/) | [24. Ինտերակտիվ ձևեր](lessons/24-practice-interactive-forms/) |
-| 9 | [25. Աղյուսակներ. HTML կառուցվածքը և ստեղծումը JS-ով](lessons/25-tables-basics/) | [26. Ինտերակտիվ աղյուսակ. ավելացում, ջնջում, տեսակավորում, որոնում](lessons/26-interactive-table/) | [27. Մինի-նախագիծ «Էլեկտրոնային մատյան»](lessons/27-practice-gradebook/) |
-| 10 | [28. Ի՞նչ է արհեստական բանականությունը (AI)](lessons/28-what-is-ai/) | [29. Պրոմպտինգ. ինչպես ճիշտ "խոսել" AI-ի հետ](lessons/29-prompting/) | [30. AI-ը որպես անձնական ուսուցիչ](lessons/30-practice-ai-tutor/) |
-| 11 | [31. AI ասիստենտները կոդի խմբագրիչում և դեբագինգ](lessons/31-ai-in-editor-debugging/) | [32. Ինտերնետից տվյալներ. `fetch`, JSON, API, և ինչպես են աշխատում AI հավելվածները](lessons/32-fetch-json-api/) | [33. Ավարտական նախագիծ. պլանավորում և մեկնարկ AI-ի հետ](lessons/33-practice-final-project-start/) |
-| 12 | [34. Կոդի որակ և նախագծի հրապարակում (GitHub Pages)](lessons/34-code-quality-github-pages/) | [35. Ամփոփում. ամբողջ դասընթացի կրկնություն և հաջորդ քայլերը](lessons/35-course-review/) | [36. Demo Day. Ավարտական նախագծերի ներկայացում 🚀](lessons/36-demo-day/) |
+| 1 | [1. Ի՞նչ է ծրագրավորումը և JavaScript-ը](lessons/01-what-is-programming/01-what-is-programming.md) | [2. Աշխատանքային միջավայր և փոփոխականներ](lessons/02-environment-variables/02-environment-variables.md) | [3. Իմ թվային անձնագիրը](lessons/03-practice-digital-passport/03-practice-digital-passport.md) |
+| 2 | [4. Տվյալների տիպեր](lessons/04-data-types/04-data-types.md) | [5. Օպերատորներ և տիպերի փոխակերպում](lessons/05-operators-type-conversion/05-operators-type-conversion.md) | [6. Մինի-հաշվիչներ](lessons/06-practice-mini-calculators/06-practice-mini-calculators.md) |
+| 3 | [7. Պայմանական օպերատոր `if` / `else`](lessons/07-if-else/07-if-else.md) | [8. Տրամաբանական օպերատորներ և `switch`](lessons/08-logical-operators-switch/08-logical-operators-switch.md) | [9. Որոշումներ կայացնող ծրագրեր](lessons/09-practice-decisions/09-practice-decisions.md) |
+| 4 | [10. `for` ցիկլ](lessons/10-for-loop/10-for-loop.md) | [11. `while`, `do...while`, `break`, `continue`](lessons/11-while-break-continue/11-while-break-continue.md) | [12. Ցիկլերի մարտահրավեր](lessons/12-practice-loops-challenge/12-practice-loops-challenge.md) |
+| 5 | [13. Ֆունկցիաներ. հիմունքներ](lessons/13-functions-basics/13-functions-basics.md) | [14. Arrow ֆունկցիաներ, տեսանելիության տիրույթ (scope), callback](lessons/14-arrow-scope-callback/14-arrow-scope-callback.md) | [15. Ֆունկցիաների գործարան](lessons/15-practice-function-factory/15-practice-function-factory.md) |
+| 6 | [16. Զանգվածներ (Arrays)](lessons/16-arrays/16-arrays.md) | [17. Օբյեկտներ և զանգվածների մեթոդներ](lessons/17-objects-array-methods/17-objects-array-methods.md) | [18. Միջանկյալ ստուգում + Տվյալների մշակում](lessons/18-practice-midterm-data/18-practice-midterm-data.md) |
+| 7 | [19. DOM-ի ներածություն. ինչպես է JS-ը "խոսում" HTML-ի հետ](lessons/19-dom-intro/19-dom-intro.md) | [20. Կոճակներ (`button`) և իրադարձություններ (events)](lessons/20-button-events/20-button-events.md) | [21. Կոճակների աշխարհ](lessons/21-practice-buttons/21-practice-buttons.md) |
+| 8 | [22. `label` և `input`. տվյալների մուտքագրում](lessons/22-label-input/22-label-input.md) | [23. Ձևեր (`form`), իրադարձություններ և վալիդացիա](lessons/23-forms-validation/23-forms-validation.md) | [24. Ինտերակտիվ ձևեր](lessons/24-practice-interactive-forms/24-practice-interactive-forms.md) |
+| 9 | [25. Աղյուսակներ. HTML կառուցվածքը և ստեղծումը JS-ով](lessons/25-tables-basics/25-tables-basics.md) | [26. Ինտերակտիվ աղյուսակ. ավելացում, ջնջում, տեսակավորում, որոնում](lessons/26-interactive-table/26-interactive-table.md) | [27. Մինի-նախագիծ «Էլեկտրոնային մատյան»](lessons/27-practice-gradebook/27-practice-gradebook.md) |
+| 10 | [28. Ի՞նչ է արհեստական բանականությունը (AI)](lessons/28-what-is-ai/28-what-is-ai.md) | [29. Պրոմպտինգ. ինչպես ճիշտ "խոսել" AI-ի հետ](lessons/29-prompting/29-prompting.md) | [30. AI-ը որպես անձնական ուսուցիչ](lessons/30-practice-ai-tutor/30-practice-ai-tutor.md) |
+| 11 | [31. AI ասիստենտները կոդի խմբագրիչում և դեբագինգ](lessons/31-ai-in-editor-debugging/31-ai-in-editor-debugging.md) | [32. Ինտերնետից տվյալներ. `fetch`, JSON, API, և ինչպես են աշխատում AI հավելվածները](lessons/32-fetch-json-api/32-fetch-json-api.md) | [33. Ավարտական նախագիծ. պլանավորում և մեկնարկ AI-ի հետ](lessons/33-practice-final-project-start/33-practice-final-project-start.md) |
+| 12 | [34. Կոդի որակ և նախագծի հրապարակում (GitHub Pages)](lessons/34-code-quality-github-pages/34-code-quality-github-pages.md) | [35. Ամփոփում. ամբողջ դասընթացի կրկնություն և հաջորդ քայլերը](lessons/35-course-review/35-course-review.md) | [36. Demo Day. Ավարտական նախագծերի ներկայացում 🚀](lessons/36-demo-day/36-demo-day.md) |
