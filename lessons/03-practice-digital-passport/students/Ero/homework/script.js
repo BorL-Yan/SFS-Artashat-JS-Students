@@ -24,8 +24,5 @@ let favoriteSubjeck = "erg"
 console.log(`im sireli xaxy ${favoriteGame}, im sireli utesty ${favoriteFood}, im sireli zbaxmunqy ${favoriteSubjeck} lsel;`)
 
 let hashvich = a = 12, b = 5
-console.log(12 + 5 )
 
-// let playername
-// consol.log
-// let 2Nam;  
+console.log(12 + 5 );
